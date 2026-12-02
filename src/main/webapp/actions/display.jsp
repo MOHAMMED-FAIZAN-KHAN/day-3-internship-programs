@@ -1,1 +1,3 @@
-<%@ page contentType="text/html;charset=UTF-8" %><h3>Welcome ${param.student}</h3>
+<%@ page contentType="text/html;charset=UTF-8" %>
+<h3>Welcome ${param.student}</h3>
+<p>Roll No: ${param.rollNo}</p>
